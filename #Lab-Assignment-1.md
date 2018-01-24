@@ -1,4 +1,4 @@
-**Heloo World Application**
+**Android Application**
 The following are the Steps required to show heloo world in the Android App
 1.Install Android studio IDE to develop the android application
 ![Android studio](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab1%20images/Android%20studio.png)
