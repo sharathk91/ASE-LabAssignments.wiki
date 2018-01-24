@@ -9,7 +9,7 @@ The following are the Steps required to show heloo world in the Android App
 
 ![Configure activity](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab1%20images/configure%20activity.png)
 4. Now a project will be created with MainActivity java file, activity_main.xml and AndroidManifest.xml file
-
+![project creation](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab1%20images/project%20creation.png)
 AndroidManifest.xml : The describes the fundamental characteristics of the app and defines each of its components.
 MainActivity.Java : This is the entry point of the application. when we build and run the applicaton, system will load the instance of this activity and load its UI .
 activity_main.xml: This describes the layout of the MainActivity. It contains the Textview Element with the "Heloo World" as the text.
