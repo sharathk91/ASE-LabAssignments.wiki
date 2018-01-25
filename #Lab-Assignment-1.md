@@ -28,3 +28,4 @@ The following is the class diagram of the Banking ATM. In this, the bank will ha
 ![Bank ATM Class diagram](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Documentation/Bank%20ATM%20Class%20diagram.png)
 
 References: Youtube,Quora,TutorialSpoint
+Contribution: Both Sharath Koppu (Class ID -13) and Aravind Sheri (Class ID - 36) have worked towards creation of Android application and class diagram of Bank ATM.
