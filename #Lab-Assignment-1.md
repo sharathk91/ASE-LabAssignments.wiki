@@ -24,4 +24,4 @@ activity_main.xml: This describes the layout of the MainActivity. It contains th
 ![Iteration 3](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Documentation/iteration%203.png)
 
 UML Class Diagram of ATM
-![Bank ATM Class diagram](https://creately.com/diagram/jctgnvnw1)
+![Bank ATM Class diagram](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Documentation/Bank%20ATM%20Class%20diagram.png)
