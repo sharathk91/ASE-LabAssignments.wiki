@@ -24,4 +24,5 @@ activity_main.xml: This describes the layout of the MainActivity. It contains th
 ![Iteration 3](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Documentation/iteration%203.png)
 
 UML Class Diagram of ATM
+The following is the class diagram of the Banking ATM. In this, the bank will have a customer and will go to ATM for making the transactions.The customer can have both current and savings account and hence in the diagram two accounts (current & savings) are the instances of account class.The association between account & ATM transactions is a bi directional.The customer can make any number of transactions  by choosing from any of the account.He can deposit,withdraw and transfer the money from his account.
 ![Bank ATM Class diagram](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Documentation/Bank%20ATM%20Class%20diagram.png)
