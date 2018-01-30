@@ -1,3 +1,6 @@
+References: Youtube,Quora,TutorialSpoint
+Contribution: Aravind Sheri (Class ID - 36)  has worked on Android application and zenhub graphs. Sharath Koppu (Class ID -13) have worked towards creation of tasks class diagram of Bank ATM,creating github repository and wiki page.
+
 **Android Application**
 The following are the Steps required to show heloo world in the Android App
 1.Install Android studio IDE to develop the android application
@@ -27,5 +30,3 @@ activity_main.xml: This describes the layout of the MainActivity. It contains th
 The following is the class diagram of the Banking ATM. In this, the bank will have a customer and will go to ATM for making the transactions.The customer can have both current and savings account and hence in the diagram two accounts (current & savings) are the instances of account class.The association between account & ATM transactions is a bi directional.The customer can make any number of transactions  by choosing from any of the account.He can deposit,withdraw and transfer the money from his account.
 ![Bank ATM Class diagram](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Documentation/Bank%20ATM%20Class%20diagram.png)
 
-References: Youtube,Quora,TutorialSpoint
-Contribution: Both Sharath Koppu (Class ID -13) and Aravind Sheri (Class ID - 36) have equally worked towards creation of Android application,class diagram of Bank ATM and Zenhub board.
