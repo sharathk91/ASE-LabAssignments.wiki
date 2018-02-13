@@ -129,6 +129,7 @@ Screenshots:
 ![Loginwith wrong credentials](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/login%20with%20wrong%20details.png)
 ![Login with google](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%202/Documentation/logging%20with%20google.png)
 ![Google pre login](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/google%20pre%20login.png)
+![Using Google login](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/google%20login.png)
 ![About Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/about.png)
 ![Contact Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/contact.png)
 ![After logout](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/after%20logout.png)
