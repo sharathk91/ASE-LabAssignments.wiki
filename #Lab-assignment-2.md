@@ -119,3 +119,16 @@ code:
 
     });
 }`
+
+Screenshots:
+![Login Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/login.png)
+![Register Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/register%20form.png)
+![Validation for register](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/validation%20for%20register%20form.png)
+![Register successful](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/registeration%20successful.png)
+![Login with register details](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/login%20with%20register%20details.png)
+![Loginwith wrong credentials](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/login%20with%20wrong%20details.png)
+![Login with google](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%202/Documentation/logging%20with%20google.png)
+![Google pre login](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/google%20pre%20login.png)
+![About Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/about.png)
+![Contact Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/contact.png)
+![After logout](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/after%20logout.png)
