@@ -4,8 +4,54 @@ Steps for creating the login and registeration page through web application
 1. Created a Login page containing username,password and submit button
 2. user can enter username,password and login to the application by registering his details in the register form
 3. User can also login through the google api and redirect to the main page
+`function onSignIn(googleUser) {
+
+    var profile = googleUser.getBasicProfile();
+    console.log('ID: ' + profile.getId());
+    console.log('Name: ' + profile.getName());
+    console.log('Image URL: ' + profile.getImageUrl());
+    console.log('Email: ' + profile.getEmail());
+    var id_token = googleUser.getAuthResponse().id_token;
+    console.log("ID Token: " + id_token);
+    localStorage.setItem("fname",profile.getName());
+    localStorage.logouturl = "";
+    window.location.href = "main.html";
+
+}`
 4. If the user is logging through the register form,the details will be stored in the local storage of the browser
+`else
+        {
+            alert("Thankyou For Registering.Now you can login with the username  and password created above");
+            localStorage.setItem("fname",firstname.value);
+            localStorage.setItem("lname",lastname.value);
+            localStorage.setItem("username",uname.value);
+            localStorage.setItem("password",pwd.value);
+            localStorage.setItem("pn",phone.value);
+            localStorage.setItem("eml",email.value);
+            localStorage.setItem("cty",city.value);
+            localStorage.setItem("ads",address.value);
+            localStorage.setItem("pcode",postelcode.value);
+            localStorage.setItem("ste",state.value);
+
+        }`
 5. while the user is entering his username/password, we are checking the details with the local storage details If it matches then we are directing to the main page else throwing an alert message with invalid password/credentials
+`function validateLoginDetails(){
+    var name = document.getElementById("name").value;
+    var pwd = document.getElementById("pwd").value;
+    var storeduname = localStorage.getItem("username");
+    var storedpwd = localStorage.getItem("password");
+
+    if(storeduname == name && storedpwd == pwd )
+    {
+
+        localStorage.logouturl = "index.html";
+        window.location = "main.html";
+
+    }
+    else{
+        alert("Invalid username or password");
+    }
+}`
 6.validation is done for the register form too The entire validation is done through Java scripts
 7.After logging to the home page, we used the Google knowledge services API and flicker Image search API to build an mashup application
 8. when the user enters any details in the search box, we are bringing the top 5 articles from the google knowledge graph API and showing it on the screen
