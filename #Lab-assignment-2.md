@@ -9,7 +9,8 @@ Steps for creating the login and registeration page through web application
 6.validation is done for the register form too The entire validation is done through Java scripts
 7.After logging to the home page, we used the Google knowledge services API and flicker Image search API to build an mashup application
 8. when the user enters any details in the search box, we are bringing the top 5 articles from the google knowledge graph API and showing it on the screen
-The following is the code to fetch the knowledge services:
+
+The following is the code to fetch the knowledge services
 9.Along with that we are also showing the Top 1st searched image from the flickr API flicker sends 2000 images but am showing only 1 image to the user
 The following is the code to fetch the articles and images:
 `function getDetails() {
@@ -46,3 +47,8 @@ The following is the code to fetch the articles and images:
 
 
 }`
+10.The above code hits the API of google and flicker to get the details of content searched
+11.In the About page of website, we have given our project problem statement and solutions to the problem
+12.In the contact page of website we have given the project team details of individuals
+13.When logout is clicked it logs out and redirects to the login page
+14.when logout is clicked if signed in through Google signin then it logs out of the google account from the application and redirects to the main page
