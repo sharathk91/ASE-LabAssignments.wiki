@@ -9,4 +9,40 @@ Steps for creating the login and registeration page through web application
 6.validation is done for the register form too The entire validation is done through Java scripts
 7.After logging to the home page, we used the Google knowledge services API and flicker Image search API to build an mashup application
 8. when the user enters any details in the search box, we are bringing the top 5 articles from the google knowledge graph API and showing it on the screen
+The following is the code to fetch the knowledge services:
 9.Along with that we are also showing the Top 1st searched image from the flickr API flicker sends 2000 images but am showing only 1 image to the user
+The following is the code to fetch the articles and images:
+`function getDetails() {
+    var item = document.getElementById("search").value;
+    var service_url = 'https://kgsearch.googleapis.com/v1/entities:search';
+    var flurl = "https://api.flickr.com/services/rest/?method=flickr.photos.search&api_key=e6a94c874098f33fa97030ad20133718&text="+item+"&per_page=1&format=json";
+    var params = {
+        'query': item,
+        'limit': 5,
+        'indent': true,
+        'key' : 'AIzaSyCuyrdAtMvA-t4YK-FL7BQTQLA4tSJIfaI',
+    };
+    document.getElementById("notes").innerHTML = "";
+    $.getJSON(service_url + '?callback=?', params, function(response) {
+        console.log(response);
+        $.each(response.itemListElement, function(i, element) {
+            $('<p>', {text:element['result']['name']}).appendTo(document.getElementById("notes"));
+
+        });
+        document.getElementById("head2").style.visibility ="visible";
+        });
+    $.getJSON(flurl,'nojsoncallback=1',function(response) {
+        console.log(response);
+        var farmid =response.photos.photo[0].farm;
+        var serverid = response.photos.photo[0].server;
+        var id = response.photos.photo[0].id;
+        var secretid =response.photos.photo[0].secret;
+        var des =response.photos.photo[0].title;
+        var srcimg = "https://farm"+farmid+".staticflickr.com/"+serverid+"/"+id+"_"+secretid+".jpg";
+        document.getElementById("showimage").style.visibility ="visible";
+        document.getElementById("head1").style.visibility ="visible";
+        document.getElementById("showimage").src = srcimg;
+        });
+
+
+}`
