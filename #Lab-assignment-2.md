@@ -100,4 +100,22 @@ code:
 11.In the About page of website, we have given our project problem statement and solutions to the problem
 12.In the contact page of website we have given the project team details of individuals
 13.When logout is clicked it logs out and redirects to the login page
+code:
+`function Logout() {
+    if(localStorage.getItem("logouturl")== ""){signOut();}
+    else {document.getElementById("log").href = localStorage.getItem("logouturl");}
+
+}`
 14.when logout is clicked if signed in through Google signin then it logs out of the google account from the application and redirects to the main page
+code:
+`function signOut() {
+
+    gapi.auth2.init({client_id: '1088887293043-2btnu5h68vcqiupkd57fjf3vo01qsvlk.apps.googleusercontent.com'});
+    var auth2 = gapi.auth2.getAuthInstance();
+    auth2.signOut().then(function () {
+
+        window.location.href="index.html";
+        document.getElementById("log").href = "index.html";
+
+    });
+}`
