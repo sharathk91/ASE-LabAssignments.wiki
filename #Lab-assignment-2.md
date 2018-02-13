@@ -1,3 +1,10 @@
+Name: Sharath Koppu,Class ID- 13,Team 10-2
+Technical partner Details:
+Name: Aravind Sheri,Class ID- 36,Team 10-2
+
+Contribution:
+Aravind: 1.b,2,3 and 5 (50%)
+Sharath: 1.a,4 (50%)
 #Assignment2
 Login and Registeration 
 Steps for creating the login and registeration page through web application
@@ -133,3 +140,5 @@ Screenshots:
 ![About Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/about.png)
 ![Contact Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/contact.png)
 ![After logout](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%202/Documentation/after%20logout.png)
+
+References: Google API, Flicker API,Stack Overflow,W3Schools,Youtube,Bootstrap templates
