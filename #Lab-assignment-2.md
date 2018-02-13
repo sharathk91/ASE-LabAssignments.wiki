@@ -4,6 +4,7 @@ Steps for creating the login and registeration page through web application
 1. Created a Login page containing username,password and submit button
 2. user can enter username,password and login to the application by registering his details in the register form
 3. User can also login through the google api and redirect to the main page
+Code:
 `function onSignIn(googleUser) {
 
     var profile = googleUser.getBasicProfile();
@@ -19,6 +20,7 @@ Steps for creating the login and registeration page through web application
 
 }`
 4. If the user is logging through the register form,the details will be stored in the local storage of the browser
+code:
 `else
         {
             alert("Thankyou For Registering.Now you can login with the username  and password created above");
@@ -35,6 +37,7 @@ Steps for creating the login and registeration page through web application
 
         }`
 5. while the user is entering his username/password, we are checking the details with the local storage details If it matches then we are directing to the main page else throwing an alert message with invalid password/credentials
+code:
 `function validateLoginDetails(){
     var name = document.getElementById("name").value;
     var pwd = document.getElementById("pwd").value;
@@ -56,9 +59,9 @@ Steps for creating the login and registeration page through web application
 7.After logging to the home page, we used the Google knowledge services API and flicker Image search API to build an mashup application
 8. when the user enters any details in the search box, we are bringing the top 5 articles from the google knowledge graph API and showing it on the screen
 
-The following is the code to fetch the knowledge services
 9.Along with that we are also showing the Top 1st searched image from the flickr API flicker sends 2000 images but am showing only 1 image to the user
 The following is the code to fetch the articles and images:
+code:
 `function getDetails() {
     var item = document.getElementById("search").value;
     var service_url = 'https://kgsearch.googleapis.com/v1/entities:search';
