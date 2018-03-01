@@ -39,6 +39,8 @@ Aravind: Twitter Authentication , Media Futures and Watson API (50%)
 
 ![Twitter Login Home Page](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/Twitter%20home.png)
 
+![Validation Errors](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/validation.png)
+
 ![Account Registeration](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/login%20using%20email%20%26%20pwd.png)
 
 ![Verify Email](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/verify%20email.png)
