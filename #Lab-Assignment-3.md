@@ -49,6 +49,8 @@
 
 ![After changing Details](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/after%20changing%20firebase%20storage.png)
 
+![Uploading Image](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/Screenshot_20180228-195403.png)
+
 ![Media Upload](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/media%20future%20using%20firebase%20login.png)
 
 ![Watson API](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180228-145436.png)
