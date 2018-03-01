@@ -37,3 +37,26 @@
 
 ![Email Verified Successfully](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/email%20verified.png)
 
+![After Email Verification](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/after%20email%20verification.png)
+
+![Firebase storage](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/firebase%20storage.png)
+
+![Firebase storage Details](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/firebase%20storage%20details%20using%20email%20login.png)
+
+**Changing Firebase Storage dynamically**
+
+![Changed storage details at firebase](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/changed%20storage.png)
+
+![After changing Details](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/after%20changing%20firebase%20storage.png)
+
+![Media Upload](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/media%20future%20using%20firebase%20login.png)
+
+![Watson API](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180228-145436.png)
+
+![Twitter Authentication](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/Twitter%20Authentication.png)
+
+![Twitter credentials](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/Twitter%20Login.png)
+
+![Media futures using twitter](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/media%20%26%20api%20futures.png)
+
+![After signed out](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/Twitter%20home.png)
