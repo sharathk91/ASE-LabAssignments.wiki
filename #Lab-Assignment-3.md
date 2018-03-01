@@ -15,6 +15,7 @@
 11. The above mentioned Keys are reuired to connect to API and need to include in our Application.
 
 **In Android Application**
+
 12.Created another two Activities and xml for the Firebase login home screen and Twitter login home screen
 13.we are using Firebase real time storage to get the details persisted in Firebase and showing in the application
 14.We are showing the team details with id in the home screen after logging in using firebase realtime storage (Feature 3)
