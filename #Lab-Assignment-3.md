@@ -28,6 +28,9 @@ Aravind: Twitter Authentication , Media Futures and Watson API (50%)
 14. We are showing the team details with id in the home screen after logging in using firebase realtime storage (Feature 3)
 15. We are using Media Gallery of android to upload an image from Phone and show it in the application (Feature 4)
 16. We have used Watson machine learning API to show the language translation  (Feature 5)
+17. After logout, the screen will redirect to login page
+18. There is also a validation in the Email and password text labels. When the user logs in with out emailed/password then login will not happen instead it will throw validation fields.
+
 
 **Screenshots**
 ![Home Screen](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/Home.png)
