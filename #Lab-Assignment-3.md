@@ -1,3 +1,10 @@
+Name: Sharath Koppu,Class ID- 13,Team 10-2 Technical partner Details: Name: Aravind Sheri,Class ID- 36,Team 10-2
+
+**Contribution: **
+
+Sharath: Firebase Login & Registeration ,Firebase Realtime Storage Retreiving and Styling (50%) 
+Aravind: Twitter Authentication , Media Futures and Watson API (50%)
+
 #Lab Assignment 3: Android Application with Login/Register, Media Futures and API's
 1. Create a new Application in Android
 2. Create an Home Activity that shows the screen with Login/Register button and Login with Twitter Button
