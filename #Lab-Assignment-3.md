@@ -16,8 +16,8 @@
 
 **In Android Application**
 
-12.Created another two Activities and xml for the Firebase login home screen and Twitter login home screen
-13.we are using Firebase real time storage to get the details persisted in Firebase and showing in the application
-14.We are showing the team details with id in the home screen after logging in using firebase realtime storage (Feature 3)
-15.We are using Media Gallery of android to upload an image from Phone and show it in the application (Feature 4)
-16.we have used Watson machine learning API to show the language translation  (Feature 5)
+12. Created another two Activities and xml for the Firebase login home screen and Twitter login home screen
+13. we are using Firebase real time storage to get the details persisted in Firebase and showing in the application
+14. We are showing the team details with id in the home screen after logging in using firebase realtime storage (Feature 3)
+15. We are using Media Gallery of android to upload an image from Phone and show it in the application (Feature 4)
+16. we have used Watson machine learning API to show the language translation  (Feature 5)
