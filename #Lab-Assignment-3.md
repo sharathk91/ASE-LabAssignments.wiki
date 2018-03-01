@@ -20,4 +20,20 @@
 13. we are using Firebase real time storage to get the details persisted in Firebase and showing in the application
 14. We are showing the team details with id in the home screen after logging in using firebase realtime storage (Feature 3)
 15. We are using Media Gallery of android to upload an image from Phone and show it in the application (Feature 4)
-16. we have used Watson machine learning API to show the language translation  (Feature 5)
+16. We have used Watson machine learning API to show the language translation  (Feature 5)
+
+**Screenshots**
+![Home Screen](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/Home.png)
+
+![Email Login Home Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/Email%20login%20home.png)
+
+![Twitter Login Home Page](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/Twitter%20home.png)
+
+![Account Registeration](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/login%20using%20email%20%26%20pwd.png)
+
+![Verify Email](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/verify%20email.png)
+
+![Email verification Link](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%203/Documentation/email%20verify%20link.png)
+
+![Email Verified Successfully](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%203/Documentation/email%20verified.png)
+
