@@ -88,3 +88,5 @@ Sharath: Webservice 1 (Clarifai API) , OCR Detection and UI (50%) Aravind: Login
 ![yslow statistics](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/yslow_statistics.png)
 
 ![Test cases](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/testcases.png)
+
+![Karma validation](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/karma_1.png)
