@@ -1,6 +1,6 @@
 **Name: Sharath Koppu,Class ID- 13,Team 10-2 Technical partner Details: Name: Aravind Sheri,Class ID- 36,Team 10-2**
 
-**Contribution: **
+**Contribution:**
 
 Sharath: Webservice 1 (Clarifai API) , OCR Detection and UI (50%) Aravind: Login and Register, Webservice 2 (Cairos API) , Karma and Jasmine Test Cases  (50%)
 
