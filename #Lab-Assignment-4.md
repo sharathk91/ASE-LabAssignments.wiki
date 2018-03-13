@@ -54,3 +54,31 @@
 **Application Deployment**
 
 36. The application is deployed and tested on both Web application and Android application
+
+**Screenshots**
+
+![Login](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/login.png)
+
+![Login with details](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/login_details.png)
+
+![Home Page](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/Home.png)
+
+![Visual detection](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/Visual%20detection.png)
+
+![Face Detection](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/Face%20detection.png)
+
+![OCR Home screen](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/ocr%20screen.png)
+
+![Take image](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/add%20image.png)
+
+![Image uploaded](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/image%20uploaded%20alert.png)
+
+![Choose photo](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/choose%20photo.png)
+
+![OCR Detection](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/OCR%20detection.png)
+
+![Yslow grades](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/yslow_grade.png)
+
+![yslow statistics](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/yslow_statistics.png)
+
+![Test cases](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/testcases.png)
