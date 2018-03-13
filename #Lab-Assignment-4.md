@@ -1,3 +1,9 @@
+**Name: Sharath Koppu,Class ID- 13,Team 10-2 Technical partner Details: Name: Aravind Sheri,Class ID- 36,Team 10-2**
+
+**Contribution: **
+
+Sharath: Webservice 1 (Clarifai API) , OCR Detection and UI (50%) Aravind: Login and Register, Webservice 2 (Cairos API) , Karma and Jasmine Test Cases  (50%)
+
 **Lab Assignment #4: Creating Login/Register, Webservices,Cordova Plugin and Karma unit test cases using Ionic framework**
 **Ionic Application**
 1. Create an Ionic Application with blank template using Node JS terminal
