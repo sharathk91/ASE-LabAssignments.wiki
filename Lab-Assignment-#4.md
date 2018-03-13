@@ -9,6 +9,7 @@
 7. We have implemented two web services in the application
 
 **Web service 1 using Clarifai API**
+
 8. This web service is used to visualize the images requested to API
 9. User can upload an image from his phone/web 
 10. Once image is uploaded, we can see the image the user has uploaded onto the screen
@@ -17,6 +18,7 @@
 13. We are showing the top 10 results out of 20 that are being fetched
 
 **Web service 2 using Cairos API**
+
 14. This web service is used to Detect the Faces of single or multiple images
 15. User can upload an image from his phone/web 
 16. Once image is uploaded, we can see the image the user has uploaded onto the screen
@@ -25,6 +27,7 @@
 19. We are showing only the Age and gender from the results of JSON and showing on the screen
 
 **Cordova OCR Plugin for Ionic**
+
 20. From the home screen we can navigate to the next screen on clicking of button OCR plugin located at the top right corner
 21. This plugin will extract the text from the images
 22. This will be helpful when the user travels from one country to other place and he might not known about the native languages of the place
@@ -33,6 +36,7 @@
 25. This text needs to be passed to translator API's that will convert to our desired language
 
 **Karma and Jasmine Unit test cases**
+
 26. We have written 3 unit test cases for the login page using karma and jasmine frameword
 27. Navigate to the Ionic project and go to the node_modules folder
 28. Install the karma and jasmine modules using npm
@@ -43,8 +47,10 @@
 33. Test cases are executed through the karma.conf.js file and results are executed in the console
 
 **Performance Testing using yslow**
+
 34. Installed the yslow extension for chrome browser and started the application
 35. We can see the results, grades and statistics of the application from the Yslow.
 
 **Application Deployment**
+
 36. The application is deployed and tested on both Web application and Android application
