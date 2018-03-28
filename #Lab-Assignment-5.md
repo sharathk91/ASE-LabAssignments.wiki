@@ -36,3 +36,6 @@
 23. We are showing the top 10 results out of 20 that are being fetched
 24. The top 10 results of the JSON data are now stored into the Mongo Database by updating the document created during register form
 
+**Google Geolocation Node Module**
+
+25. 
