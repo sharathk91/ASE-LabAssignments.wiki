@@ -1,3 +1,10 @@
+**Name: Sharath Koppu,Class ID- 13,Team 10-2 Technical partner Details: Name: Aravind Sheri,Class ID- 36,Team 10-2**
+
+**Contribution:**
+
+**Sharath: Login/Register with Mongo Database and Web Service with CRUD Operation in Mongo DB  (50%)**
+**Aravind: Node module (Google Geolocation) and UI (50%)**
+
 **Steps for creating Mean Stack Application with Client/Server, Login & Register Page, Mongo Database,CRUD Operations and a module**
 
 **Creating MLab Account**
