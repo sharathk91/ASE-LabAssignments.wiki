@@ -1,3 +1,13 @@
+**Name: Sharath Koppu,Class ID- 13,Team 10-2**
+
+**Technical partner Details: Name: Aravind Sheri,Class ID- 36,Team 10-2**
+
+**Contribution:**
+
+**Sharath: Pushing the Project into Git and Heroku Cloud, Wiki document (50%)**
+
+**Aravind: Configuration files required for Cloud deployment, Turntin document (50%)**
+
 **Steps for Deploying the Application into Cloud Platform - Heroku**
 
 Heroku Cloud Deployment Link : [Heroku Deployment](https://tranquil-lake-79412.herokuapp.com/index.html)
