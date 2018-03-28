@@ -25,4 +25,14 @@
 15. In the Node JS server file, print the details in the console after inserting the details into Mongo DB 
 16. After registering, the user can login with the email and password created and navigate to the Home Screen
 
+**Calling Rest Service and updating the results(CRUD Operations) in Mongo Database**
+
+17. In the Mongo DB, for each and every user registeration a document is created with Email and password
+18. Clarifai Tweb service is used to visualize the images requested to API
+19. User can upload an image from his phone/web
+20. Once image is uploaded, we can see the image the user has uploaded onto the screen
+21. We can get the prediction analysis of the image by requesting the base64 format of the image to the Clarifai Rest API
+22. Once the request has made, the API returns top 20 results in the form of JSON
+23. We are showing the top 10 results out of 20 that are being fetched
+19. The top 10 results of the JSON data are now stored into the Mongo Database by updating the document created during register form
 
