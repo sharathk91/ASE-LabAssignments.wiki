@@ -34,5 +34,5 @@
 21. We can get the prediction analysis of the image by requesting the base64 format of the image to the Clarifai Rest API
 22. Once the request has made, the API returns top 20 results in the form of JSON
 23. We are showing the top 10 results out of 20 that are being fetched
-19. The top 10 results of the JSON data are now stored into the Mongo Database by updating the document created during register form
+24. The top 10 results of the JSON data are now stored into the Mongo Database by updating the document created during register form
 
