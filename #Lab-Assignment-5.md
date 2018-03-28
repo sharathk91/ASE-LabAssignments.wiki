@@ -1,4 +1,4 @@
-**Name: Sharath Koppu,Class ID- 13,Team 10-2 **
+**Name: Sharath Koppu,Class ID- 13,Team 10-2**
 
 **Technical partner Details: Name: Aravind Sheri,Class ID- 36,Team 10-2**
 
