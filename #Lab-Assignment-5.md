@@ -38,4 +38,9 @@
 
 **Google Geolocation Node Module**
 
-25. 
+25. We used the Google Geolocation Cordova plugin to show the users current location
+26. We are showing the latitude and longitude of the user where he is present
+27. Along with the above we are also showing the users street address with the google map along with the marker on it
+28. We used the google geolocation API to get the above details
+29. To work in ionic we need to install cordova plugin for ionic
+30. The prerequisite to work geolocation is we need to enable location services in the phone
