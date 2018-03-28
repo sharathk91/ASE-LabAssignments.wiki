@@ -14,6 +14,9 @@
 7. Go to the path where the application is built
 8. Created a login and register page with email and password as the inputs
 9. Create a project in the Firebase and authenticate with the login and register page created in ionic
+
+**Mongo Database**
+
 10. Create a Node JS Server that will listen to the application running at localhost with port no 8080
 11. Now in the angular js file where the login/register functionality is implemented, collect the register form details from the client and post it to the register page.
 12. In the node js server file created earlier, receive the details posted from the angular JS and pass the data to the mongo database.
