@@ -17,7 +17,7 @@
 
 **Inserting Data into Mongo DB**
 
-12.Create a JS file for inserting the data into Mongo DB in the Node JS application
+12. Create a JS file for inserting the data into Mongo DB in the Node JS application
 13. Create a mongo client to connect the mongo db using the url created
 14. Define all the parameters to insert the data into the Mongo Database like class id, first name,last name, phone no, email, address,city,state.
 15. Using the database collection and database name insert each data into Mongo DB
