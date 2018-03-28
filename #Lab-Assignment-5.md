@@ -44,3 +44,26 @@
 28. We used the google geolocation API to get the above details
 29. To work in ionic we need to install cordova plugin for ionic
 30. The prerequisite to work geolocation is we need to enable location services in the phone
+
+**Screenshots**
+![Node JS Server Start](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/node%20server%20start.png)
+
+![Login](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/login.png)
+
+![Register](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/register_details.png)
+
+![Mongo DB Insertion](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/mongodb_insertion.png)
+
+![Node JS Server insertion of MongoDB](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/node%20server%20_insertion.png)
+
+![Web services ](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/home.png)
+
+![Clarifai API](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/update%20details.png)
+
+![Output](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/prediction.png)
+
+![MongoDB Updation](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/mongodb_updation.png)
+
+![Node JS Server updation](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/node%20server_updation.png)
+
+![Geolocation node Module](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%205/Documentation/geolocation_module.png)
