@@ -40,3 +40,10 @@ Heroku Cloud Deployment Link : [Heroku Deployment](https://tranquil-lake-79412.h
 ![App in heroku](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/app%20in%20heroku%20cloud.png)
 
 ![Cloud Link](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/cloud%20execution.png)
+
+![Home](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/home.png)
+
+![Web service](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/web%20service.png)
+
+![OCR](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/web%20service.png)
+
