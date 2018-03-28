@@ -1,5 +1,7 @@
 **Steps for Deploying the Application into Cloud Platform - Heroku**
 
+Heroku Cloud Deployment Link : [Heroku Deployment](https://tranquil-lake-79412.herokuapp.com/index.html)
+
 **Configurations**
 
 1. Register into Heroku and create an account
@@ -30,3 +32,11 @@
 20. Now push the application to the Heroku cloud using the URL created earlier by using the command git push --set-upstream <<URL created in Step 19>> master
 21. Now we can check the application deployment in the heroku by logging into it using the credentials registered.
 22. we can run the application from the heroku by opening the application from the heroku cloud
+
+**Screenshots**
+
+![cloud deployment](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/project%20deployment.png)
+
+![App in heroku](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/app%20in%20heroku%20cloud.png)
+
+![Cloud Link](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/cloud%20execution.png)
