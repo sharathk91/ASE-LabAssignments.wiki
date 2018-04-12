@@ -59,3 +59,13 @@ Credentials: sharathk91@gmail.com/sharath@vce
 
 ![OCR](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/web%20service.png)
 
+![OCR Screen](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/ocr%20screen.png)
+
+![Choose image](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%204/Documentation/choose%20photo.png)
+
+![Add image](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%204/Documentation/add%20image.png)
+
+![Image Uploaded](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%204/Documentation/Take%20photo.png)
+
+![Word detection](https://github.com/sharathk91/CS5551_Team10_LabAssignments/blob/master/Lab%20Assignment%204/Documentation/OCR%20detection.png)
+
