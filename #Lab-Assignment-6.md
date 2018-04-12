@@ -47,7 +47,7 @@ Credentials: sharathk91@gmail.com/sharath@vce
 
 **Screenshots**
 
-![cloud deployment](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/project%20deployment.png)
+![Cloud execution](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/cloud%20execution1.png)
 
 ![App in heroku](https://raw.githubusercontent.com/sharathk91/CS5551_Team10_LabAssignments/master/Lab%20Assignment%206/Documentation/app%20in%20heroku%20cloud.png)
 
