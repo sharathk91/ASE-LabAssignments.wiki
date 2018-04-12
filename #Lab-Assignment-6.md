@@ -11,6 +11,7 @@
 **Steps for Deploying the Application into Cloud Platform - Heroku**
 
 Heroku Cloud Deployment Link : [Heroku Deployment](https://tranquil-lake-79412.herokuapp.com/index.html)
+Credentials: sharathk91@gmail.com/sharath@vce
 
 **Configurations**
 
